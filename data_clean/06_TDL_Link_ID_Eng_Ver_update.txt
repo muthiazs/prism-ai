@@ -1,0 +1,62 @@
+--- DOCUMENT METADATA ---
+document_id: DOC-006-TDL-LINK-ID
+source_file: TDL Eng Ver_update.pdf
+source_sha256: E8B72DFBD32C1C81302F63D9129A80DA89159C156F68E5CA3F4DCE042BC6CEAB
+source_type: product_brochure_ocr
+publisher: PT Len Industri (Persero) / DEFEND ID
+canonical_product: Link ID
+aliases: Link ID, LINK ID, Link-ID, TDL, Tactical Data Link, National Tactical Data Link
+category: Tactical Data Link (TDL) / Network-Centric Warfare Communications
+domain_sectors: Defense, Joint Multi-Domain (Land, Air, Maritime Surface, Subsurface)
+total_pages: 1
+quantitative_specs_status: NOT_SPECIFIED_IN_BROCHURE
+security_classification: INTERNAL_PRODUCT_CATALOG
+language: en
+---
+
+=== PAGE 1 ===
+Product: Link ID (Tactical Data Link / TDL)
+Aliases: Link ID, LINK ID, Link-ID, TDL, Tactical Data Link, National Tactical Data Link
+Source: TDL Eng Ver_update.pdf | Page: 1
+
+[PRODUCT TITLE]
+Link ID
+Tactical Data Link (TDL)
+
+[PRODUCT DESCRIPTION]
+Link ID is a Tactical Data Link (TDL) system implementing the Link-ID TDL standard to facilitate automated, secure, and reliable tactical data exchange between connected participant units via radio networks, satellite communication, fiber optic, and any communication media available on the platform. It integrates with Command and Control (C2), Mission Systems (MS), and Combat Management Systems (CMS) to provide Common Situational Awareness and Improved Coordination.
+
+[TACTICAL DATA EXCHANGE CAPABILITIES]
+- Participant Location & Identification (PLI)
+- Track Data Exchange
+- Electronic Warfare (EW) Bearing
+- Reference Point
+- Tactical Figure
+- Tactical Command Order
+- Engagement Status Reporting
+- Free Text Messaging
+- Correlation and De-Correlation
+- Change Data Order
+- Link Pointer
+- Controlling Unit
+- Handover
+- Additional tactical message types supported under the Link-ID standard
+
+[KEY FEATURES]
+- Track Management
+- Software-Embedded Data Encryption
+- Multi-Mode Communication: Line of Sight (LOS), Extended Line of Sight (ELOS), Beyond Line of Sight (BLOS)
+- Supports Over-The-Horizon Targeting (OTHT)
+- Relay Networking Capability
+- Adaptive Data Rate Operation
+- Self-Forming and Self-Managing Network
+- Late Network Entry
+- Multi-Participant Support
+- Reliable Data Transmission with Automatic Repeat Request (ARQ)
+
+[DIAGRAM CONTEXT]
+Multi-Domain Tactical Data Link Network Diagram: Illustrates interconnected communication paths across Radio Net-1, Radio Net-2, and Satellite links uniting Land Command Control, Airborne Warning and Control System (AWACS), Maritime Patrol Aircraft (MPA), Surface Ships, Submarines, and Land Platforms into a single tactical picture.
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: This brochure does not provide exact RF frequency bands, throughput/data rates (kbps/Mbps), maximum participant node count, encryption cipher standards, hardware dimensions, or power requirements.

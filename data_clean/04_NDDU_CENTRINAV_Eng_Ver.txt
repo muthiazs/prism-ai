@@ -1,0 +1,73 @@
+--- DOCUMENT METADATA ---
+document_id: DOC-004-NDDU-CENTRINAV
+source_file: NDDU Eng Ver.pdf
+source_sha256: 8E60F63C03A08EFC2903529ECEC4116C58A011B61A633F5FDF2EBD66A5EAF816
+source_type: product_brochure_ocr
+publisher: PT Len Industri (Persero) / DEFEND ID
+canonical_product: CENTRINAV
+aliases: CENTRINAV, NDDU, Navigation Data Distribution Unit, Navigation Data Distribution System
+category: Navigation Data Distribution Subsystem
+domain_sectors: Defense, Maritime, Naval Vessels
+total_pages: 1
+quantitative_specs_status: AVAILABLE
+security_classification: INTERNAL_PRODUCT_CATALOG
+language: en
+---
+
+=== PAGE 1 ===
+Product: CENTRINAV (Navigation Data Distribution System / NDDU)
+Aliases: CENTRINAV, NDDU, Navigation Data Distribution Unit, Navigation Data Distribution System
+Source: NDDU Eng Ver.pdf | Page: 1
+
+[PRODUCT TITLE]
+CENTRINAV
+Navigation Data Distribution System (NDDU)
+
+[PRODUCT DESCRIPTION]
+CENTRINAV (Navigation Data Distribution System / NDDU) is a critical subsystem designed to collect, process, and distribute accurate real-time navigation data - including position, velocity, heading, and time - across multiple platforms and systems in maritime or defense environments to ensure operational performance, safety, and mission accuracy.
+
+[KEY FEATURES]
+- Centralized Data Integration
+- Real-Time Distribution
+- Synchronization
+- Redundancy and Reliability
+- Scalability and Flexibility
+- User-Friendly System Administration Interface
+- Navigation Data Simulation for Maintenance and Training Mode
+
+[TECHNICAL SPECIFICATIONS]
+- Supported Hardware Interfaces:
+  * Serial: RS-422, RS-485, RS-232
+  * Ethernet: TCP/IP Client or Server, UDP Unicast, Broadcast, Multicast
+  * Digital: Pulses PPS/PPNM, Logic
+  * Analog (Optional): Synchro
+- Supported Data Protocols:
+  * NMEA-0183
+  * IEC 61162-1, IEC 61162-2, IEC 61162-450
+  * Proprietary (on request based on Interface Control Document / ICD)
+- Serial Configuration: Configurable serial baudrates.
+- Data Update Frequency: Up to 100 Hz.
+- Serial / Digital / Analog Port Capacity: Up to 32 ports (input or output) for Serial, Digital, or Analog interfaces.
+- Ethernet Port Capacity: Up to 20 Gigabit Ethernet ports with unlimited clients.
+- Hardware & Power:
+  * Marine-grade hardware
+  * NTP Time Server
+  * Marine-grade Uninterruptible Power Supply (UPS) system
+- Web-Based System Administration Capabilities:
+  1. Sensor Devices Configuration
+  2. Consumer Devices Configuration
+  3. Interfaces Configuration
+  4. Automatic Data Logger for Incoming and Outgoing Data
+  5. Real-Time Diagnostics
+  6. Sensor Data Simulation for Maintenance and Training Mode
+  7. Automatic Selection of Sensor Data Source
+
+[DIAGRAM CONTEXT]
+System Configuration Diagram ("Konfigurasi Umum Sistem NDDU"):
+- Navigation Sensor Inputs: GPS 1, GPS 2, AIS 1, AIS 2, Echosounder, Speedlog, Gyro 1, Gyro 2, Meteo/Weather Sensor, Magnetic Compass.
+- Central Unit: NDDU System (CENTRINAV).
+- Downstream Consumer Systems: Navigation Radar, ESM (Electronic Support Measures), WECDIS (Warship Electronic Chart Display and Information System), CMS (Combat Management System).
+
+[DATA COMPLETENESS NOTES]
+Available quantitative specs: Update frequency (up to 100 Hz), up to 32 Serial/Digital/Analog ports, up to 20 Gigabit Ethernet ports with unlimited clients, exact interface and protocol standards.
+Not specified in brochure (requires PO tacit knowledge if requested): Physical dimensions, weight, power consumption (Watts), operating temperature range, ingress protection (IP) rating.

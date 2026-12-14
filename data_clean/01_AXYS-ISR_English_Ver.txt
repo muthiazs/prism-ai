@@ -1,0 +1,52 @@
+--- DOCUMENT METADATA ---
+document_id: DOC-001-AXYS-ISR
+source_file: AXYS-ISR English Ver.pdf
+source_sha256: DEAAB04D236FB2A3B9B8117060B5A7870C6D65C11FBD178A87252BB9CB7DDE5E
+source_type: product_brochure_ocr
+publisher: PT Len Industri (Persero) / DEFEND ID
+canonical_product: AXYS-ISR
+aliases: AXYS-ISR, AXYS - ISR, ISR Command Control System, ISR C2 System
+category: Command Control / Intelligence, Surveillance, and Reconnaissance (ISR)
+domain_sectors: Defense, Multi-Domain C4ISR (Space, Air, Sea, Land)
+total_pages: 1
+quantitative_specs_status: NOT_SPECIFIED_IN_BROCHURE
+security_classification: INTERNAL_PRODUCT_CATALOG
+language: en
+---
+
+=== PAGE 1 ===
+Product: AXYS-ISR (ISR Command Control System)
+Aliases: AXYS-ISR, AXYS - ISR, ISR Command Control System, ISR C2 System
+Source: AXYS-ISR English Ver.pdf | Page: 1
+
+[PRODUCT TITLE]
+AXYS-ISR
+ISR Command Control System
+
+[PRODUCT DESCRIPTION]
+A system that sees everything. It is the digital nerve center that fuses all kinds of sensors from space, air, sea, and land into one living map, watching the world in real time. It is an elite digital command post, plugged into the coverage area like a neural network, sensing everything, analyzing in real time, and commanding with precision faster than the enemy can react.
+
+[FEATURES]
+- Navigation and Flight Management: Display current flight position and current mission profile.
+- Secure Communication: Communicate using a secure and guaranteed channel, whether by Radio or Satcom.
+- Datalink Network: Equipped with data link capabilities to disseminate data on objects detected by sensors.
+- Sensor Integration: Can receive data from various types of sensors such as Radar, AIS, EO/IR, and ESM in different data formats.
+- Intelligence Gathering: Able to store sensor capture data as an effort to collect an intelligence database.
+- Message Over Link: Able to send text and images via data link networks to support operations.
+- Recording and Replay: Automatically records all operational and flight data for later analysis.
+- Export Report Table: Export all tactical objects into a report document that can be customized according to user requests.
+- Alert Warning: Generates alerts when an object enters or exits a designated area.
+- Tactical Display:
+  * Configurable maps accompanied by contour data (vector or raster files).
+  * Customizable tactical object symbols.
+  * Supports various measurement units.
+  * Supports various types of grids.
+  * Tactical Object filter.
+
+[DIAGRAM CONTEXT]
+1. Central ISR C2 Architecture Diagram: Shows the central ISR Command Control System fusing inputs from Maritime Patrol Aircraft (MPA), Communication links (Satcom and Radio), Radar, Electro-Optical (EO/IR) sensors, ISR Satellite, and Unmanned Aerial Vehicles (UAV).
+2. Multi-Domain Operational Network Diagram: Illustrates integrated multi-domain surveillance across air (aircraft, UAVs), maritime surface (naval ships), subsurface (submarines), and coastal/land stations connected via Link ID tactical data link to the central ISR command center.
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: This brochure does not provide hardware dimensions, weight, power consumption, maximum track capacity, processing latency, or environmental MIL-STD ratings.

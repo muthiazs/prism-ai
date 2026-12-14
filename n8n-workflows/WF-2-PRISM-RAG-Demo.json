@@ -1,0 +1,269 @@
+{
+  "name": "WF-2-PRISM-RAG-Demo",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "prism-demo-chat",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "wf2-webhook",
+      "name": "Webhook PRISM Demo",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        180,
+        300
+      ],
+      "webhookId": "prism-demo-chat-webhook"
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json;\nconst body = raw.body || raw;\nconst prompt = String(body.prompt || body.chatInput || '').trim();\nconst sessionId = String(body.session_id || 'demo-session');\n\nif (!prompt) {\n  throw new Error('Field prompt tidak boleh kosong.');\n}\n\nreturn [{\n  json: {\n    prompt,\n    session_id: sessionId,\n    start_ms: Date.now()\n  }\n}];"
+      },
+      "id": "wf2-normalize",
+      "name": "Normalize Prompt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        400,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "load",
+        "tableName": "n8n_prism_vectors",
+        "prompt": "={{ $json.prompt }}",
+        "topK": 8,
+        "includeDocumentMetadata": true,
+        "options": {}
+      },
+      "id": "wf2-pgvector-search",
+      "name": "Search PGVector Top-8",
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePGVector",
+      "typeVersion": 1.3,
+      "position": [
+        640,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-embedding-001"
+      },
+      "id": "wf2-gemini-embeddings",
+      "name": "Gemini Embeddings Query",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        640,
+        540
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const req = $('Normalize Prompt').first().json;\nconst items = $input.all();\n\nconst contextBlocks = items.map((item, idx) => {\n  const doc = item.json.document || item.json;\n  const meta = doc.metadata || item.json.metadata || {};\n  const content = doc.pageContent || doc.text || item.json.text || '';\n  const source = meta.source_file || 'Unknown Source';\n  const page = meta.page_ref || '1';\n  const product = meta.canonical_product || 'Unknown Product';\n  const aliases = meta.aliases || '-';\n  return `[CHUNK ${idx + 1}]\\nSource File: ${source}\\nPage: ${page}\\nProduct: ${product}\\nAliases: ${aliases}\\nContent:\\n${content}`;\n}).join('\\n\\n========================================\\n\\n');\n\nconst llmUserPrompt = `PERTANYAAN / MOM PELANGGAN:\\n${req.prompt}\\n\\nKONTEKS KATALOG PT LEN (HANYA GUNAKAN FAKTA DARI SINI):\\n${contextBlocks || '(TIDAK ADA CHUNK RELEVAN DITEMUKAN)'}`;\n\nreturn [{\n  json: {\n    session_id: req.session_id,\n    user_prompt: req.prompt,\n    start_ms: req.start_ms,\n    retrieved_count: items.length,\n    llm_user_prompt: llmUserPrompt\n  }\n}];"
+      },
+      "id": "wf2-build-context",
+      "name": "Build RAG Context",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.llm_user_prompt }}",
+        "messages": {
+          "messageValues": [
+            {
+              "type": "SystemMessagePromptTemplate",
+              "message": "Kamu adalah PRISM AI, asisten Product Recommendation & Solution Matching untuk PT Len Industri (DEFEND ID).\nAnalisis pertanyaan atau MoM pelanggan HANYA berdasarkan KONTEKS KATALOG PT LEN yang diberikan.\n\nATURAN WAJIB (ANTI-HALUSINASI):\n1. DILARANG mengarang angka teknis (daya, bobot, jarak, dimensi, harga, sertifikasi, jumlah kanal). Jika informasi tidak ada di konteks atau tertulis 'NOT SPECIFIED IN BROCHURE', jelaskan secara jujur di array 'technical_gaps' dan beri fit_status 'PARTIAL' atau 'GAP'.\n2. Pahami alias produk PT Len secara akurat: MANDHALA (MK2) = AXYS-CMS = MANDHALA-NG; CENTRINAV = NDDU; OMNICOM-NV = OMNICORE-NV; Link ID = TDL.\n3. Setiap produk yang direkomendasikan WAJIB disertai sitasi akurat ('source_file', 'page', 'product', 'quote') yang benar-benar ada di konteks.\n4. Jika skenario membutuhkan beberapa sistem yang saling terintegrasi, rekomendasikan sebagai paket kombinasi.\n5. Jika kebutuhan pelanggan di luar portofolio PT Len, nyatakan secara eksplisit di 'technical_gaps' dan 'summary'.\n6. Jawab dalam Bahasa Indonesia yang profesional dan ringkas.\n7. Kembalikan HANYA JSON murni valid tanpa markdown code fence, mengikuti struktur PERSIS berikut:\n{\n  \"summary\": \"Ringkasan rekomendasi solusi dalam 2-4 kalimat\",\n  \"recommended_products\": [\n    {\n      \"name\": \"Nama Produk Kanonikal\",\n      \"role\": \"Peran produk dalam menjawab kebutuhan pelanggan\",\n      \"fit_status\": \"MATCH | PARTIAL | GAP\"\n    }\n  ],\n  \"technical_gaps\": [\n    \"Daftar celah spesifikasi yang belum ada di brosur atau kebutuhan di luar portofolio\"\n  ],\n  \"citations\": [\n    {\n      \"source_file\": \"Nama file PDF sumber\",\n      \"page\": \"Nomor halaman\",\n      \"product\": \"Nama produk\",\n      \"quote\": \"Kutipan singkat fakta dari brosur\"\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      "id": "wf2-llm-chain",
+      "name": "PRISM Gemini Synthesizer",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.4,
+      "position": [
+        1140,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.5-flash-lite",
+        "options": {
+          "temperature": 0.1
+        }
+      },
+      "id": "wf2-gemini-chat",
+      "name": "Gemini Flash",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1140,
+        540
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const ctx = $('Build RAG Context').first().json;\nconst rawOut = $input.first().json;\nconst rawText = String(rawOut.text || rawOut.output || rawOut.response || '').trim();\n\nconst cleaned = rawText\n  .replace(/^```json\\s*/i, '')\n  .replace(/^```\\s*/i, '')\n  .replace(/```\\s*$/i, '')\n  .trim();\n\nlet parsed;\ntry {\n  parsed = JSON.parse(cleaned);\n} catch (e) {\n  const jsonMatch = cleaned.match(/\\{[\\s\\S]*\\}/);\n  if (jsonMatch) {\n    try {\n      parsed = JSON.parse(jsonMatch[0]);\n    } catch (_) {\n      parsed = null;\n    }\n  }\n}\n\nif (!parsed || typeof parsed !== 'object') {\n  parsed = {\n    summary: rawText || 'Maaf, respons AI gagal diparsing ke JSON.',\n    recommended_products: [],\n    technical_gaps: ['Format respons AI tidak terstruktur; silakan coba ulangi prompt.'],\n    citations: []\n  };\n}\n\nconst latencyMs = Date.now() - (ctx.start_ms || Date.now());\n\nreturn [{\n  json: {\n    session_id: ctx.session_id,\n    user_prompt: ctx.user_prompt,\n    summary: String(parsed.summary || ''),\n    recommended_products: Array.isArray(parsed.recommended_products) ? parsed.recommended_products : [],\n    technical_gaps: Array.isArray(parsed.technical_gaps) ? parsed.technical_gaps : [],\n    citations: Array.isArray(parsed.citations) ? parsed.citations : [],\n    latency_ms: latencyMs\n  }\n}];"
+      },
+      "id": "wf2-parse-json",
+      "name": "Parse Safe JSON",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1420,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ summary: $json.summary, recommended_products: $json.recommended_products, technical_gaps: $json.technical_gaps, citations: $json.citations, latency_ms: $json.latency_ms, session_id: $json.session_id }) }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "wf2-respond",
+      "name": "Respond JSON to UI",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1680,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "INSERT INTO demo_prompt_logs (session_id, user_prompt, ai_summary, recommended_products, citations_json, technical_gaps_json, latency_ms) VALUES ($1, $2, $3, $4::jsonb, $5::jsonb, $6::jsonb, $7);",
+        "options": {
+          "queryReplacement": "={{ [$json.session_id, $json.user_prompt, $json.summary, JSON.stringify($json.recommended_products), JSON.stringify($json.citations), JSON.stringify($json.technical_gaps), $json.latency_ms] }}"
+        }
+      },
+      "id": "wf2-log-db",
+      "name": "Log Demo Prompt",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.5,
+      "position": [
+        1680,
+        420
+      ],
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Webhook PRISM Demo": {
+      "main": [
+        [
+          {
+            "node": "Normalize Prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize Prompt": {
+      "main": [
+        [
+          {
+            "node": "Search PGVector Top-8",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search PGVector Top-8": {
+      "main": [
+        [
+          {
+            "node": "Build RAG Context",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Embeddings Query": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Search PGVector Top-8",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build RAG Context": {
+      "main": [
+        [
+          {
+            "node": "PRISM Gemini Synthesizer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Flash": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "PRISM Gemini Synthesizer",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "PRISM Gemini Synthesizer": {
+      "main": [
+        [
+          {
+            "node": "Parse Safe JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Safe JSON": {
+      "main": [
+        [
+          {
+            "node": "Respond JSON to UI",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Log Demo Prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "wf2-prism-demo-v1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

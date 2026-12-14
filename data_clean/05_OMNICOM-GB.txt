@@ -1,0 +1,61 @@
+--- DOCUMENT METADATA ---
+document_id: DOC-005-OMNICOM-GB
+source_file: OMNICOM-GB.pdf
+source_sha256: 478607286DFDE8E8672665F5B8C44A414F45B27C6BFA5B5C775EFADF354994B5
+source_type: product_brochure_ocr
+publisher: PT Len Industri (Persero) / DEFEND ID
+canonical_product: OMNICOM-GB
+aliases: OMNICOM-GB, OMNICOM - GB, Voice and Video Communication System, Integrated Communication System - Ground Base Version
+category: Mission-Critical Integrated Communication System (Ground Base)
+domain_sectors: Defense, Command Center, Ground-to-Ground and Ground-to-Air Communications
+total_pages: 1
+quantitative_specs_status: NOT_SPECIFIED_IN_BROCHURE
+security_classification: INTERNAL_PRODUCT_CATALOG
+language: en
+---
+
+=== PAGE 1 ===
+Product: OMNICOM-GB (Voice and Video Communication System)
+Aliases: OMNICOM-GB, OMNICOM - GB, Voice and Video Communication System, Integrated Communication System - Ground Base Version
+Source: OMNICOM-GB.pdf | Page: 1
+
+[PRODUCT TITLE]
+OMNICOM-GB
+Voice and Video Communication System
+
+[PRODUCT DESCRIPTION]
+OMNICOM-GB is an integrated communication solution that combines IP/VoIP-based Voice Communication and WebRTC-based Video Communication in one connected ecosystem. It enables secure, interoperable voice communication, group calls, near real-time monitoring, and recording alongside video conferencing, stream sensor management, content sharing, collaborative features, and video quality monitoring.
+
+[VOICE COMMUNICATION FEATURES]
+- Voice call control and signaling
+- Voice and media processing
+- Call routing and connection management
+- Conference communication services
+- Voice recording and playback
+- User and endpoint management
+- System configuration and administration
+- Monitoring and diagnostics
+- Communication gateway functions
+- System and network management
+- System security mechanisms
+
+[VIDEO COMMUNICATION FEATURES]
+- Video conference instant session
+- Video conference scheduling session
+- Stream sensor management
+- Recording session
+- Sharing content in session
+- Participant management
+- Layout view configuration
+- Send file and message
+- Monitoring video quality and connection
+- Participant access rights configuration
+- Collaborative features
+- System security mechanisms
+
+[CROSS-REFERENCE NOTE]
+In the DEFEND ID 2025 Catalog (Brosur PT Len Industri (2).pdf, Page 11 / Catalog Page 09), OMNICOM - GB is also documented as "Integrated Communication System - Ground Base Version" with compliance to EUROCAE ED-137 standard, supporting Ground-to-Ground and Ground-to-Air communication, redundant configurations, configurable channels, and hybrid integration of modern IP infrastructure with legacy/traditional radio systems.
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: This brochure does not provide maximum concurrent voice/video users, bandwidth requirements, hardware dimensions, power consumption, encryption algorithms, or latency figures.

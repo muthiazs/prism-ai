@@ -1,0 +1,52 @@
+--- DOCUMENT METADATA ---
+document_id: DOC-002-AXYS-MS
+source_file: AXYS-MS CTDLS Eng Ver.pdf
+source_sha256: FB422F8A1CF45640D5834A89BC60A1DBB71EFBD3236EAD6E15F62BD653D1BD0E
+source_type: product_brochure_ocr
+publisher: PT Len Industri (Persero) / DEFEND ID
+canonical_product: AXYS-MS
+aliases: AXYS-MS, AXYS - MS, CTDLS AXYS-MS, MPA Mission System, Maritime Patrol Aircraft Mission System
+category: Airborne Mission System / Maritime Domain Awareness (MDA)
+domain_sectors: Defense, Aerospace, Maritime Surveillance, SAR, ISR, C4ISR
+total_pages: 1
+quantitative_specs_status: NOT_SPECIFIED_IN_BROCHURE
+security_classification: INTERNAL_PRODUCT_CATALOG
+language: en
+---
+
+=== PAGE 1 ===
+Product: AXYS-MS (CTDLS AXYS-MS / MPA Mission System)
+Aliases: AXYS-MS, AXYS - MS, CTDLS AXYS-MS, MPA Mission System
+Source: AXYS-MS CTDLS Eng Ver.pdf | Page: 1
+
+[PRODUCT TITLE]
+CTDLS AXYS-MS
+MPA Mission System
+
+[PRODUCT DESCRIPTION]
+AXYS-MS is the brain and nerve center of a Maritime Patrol Aircraft (MPA), fusing sensors, tactical data, and real-time intelligence into one powerful, mission-ready ecosystem. It transforms the aircraft from a simple platform into a multi-role surveillance system, capable of enabling the crew to carry out complex surveillance, reconnaissance, and response tasks.
+
+[KEY FEATURES]
+- Navigation and Flight Management
+- Secure Communication
+- Datalink Network
+- Sensor Integration
+- Message Over Link
+- Recording and Replay
+- Export Report
+- Territorial Violation Warning
+- Tactical Display
+
+[ADVANTAGES]
+- Sensor Fusion: Integrates sensor fusion algorithms to combine radar, EO/IR, ESM, and acoustic data into a common operational picture (COP). Capabilities include target recognition, anomaly detection, sensor cueing, predictive tracking, and automated correlation for dual designation.
+- Dynamic Threat and Behavioral Profiling: Designed not only to detect known threats, but also to identify suspicious or deviant behavior at sea. Behavioral indicators such as deviation from typical trade routes, stopping in unusual zones, or spoofing AIS are entered into the system database to enrich the intelligence database and improve anomaly detection accuracy.
+- Adaptive and Modular: The MPA Mission System can be extensively developed to suit all maritime operational needs. It supports multiple mission profiles including ISR, Search and Rescue (SAR), Maritime Surveillance, and C4ISR while maintaining high reliability, interoperability, and future-proofing.
+- Multi-Layered Surveillance Strategy: Supports overlapping sensor ranges and mission profiles for persistent Maritime Domain Awareness (MDA), combining broad-area scanning (radar and ESM) with focused surveillance (EO/IR and sonobuoys).
+
+[DIAGRAM CONTEXT]
+1. Airborne Mission System Integration Diagram: Depicts the AXYS-MS Mission System operator console connected directly to airborne subsystems including FLIR/TV (EO/IR), Radar, Cockpit Display, Tactical Data Link, IFF (Identification Friend or Foe), Navigation GPS, and ESM (Electronic Support Measures).
+2. Platform Visual: Shows Maritime Patrol Aircraft (MPA) platform integration.
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: This brochure does not provide console dimensions, weight, airborne SWaP (Size, Weight, and Power), aircraft power bus voltage, DO-178C/MIL-STD certification levels, or sensor interface counts.

@@ -1,0 +1,747 @@
+--- DOCUMENT METADATA ---
+document_id: DOC-007-LEN-DEFEND-ID-2025
+source_file: Brosur PT Len Industri (2).pdf
+source_sha256: F910C63B658DD96604CEFB40B35C55D87505959DD0BF71A84F75BF9DCE4B94D7
+source_type: multi_product_catalog_ocr
+publisher: PT Len Industri (Persero) / DEFEND ID (Ministry of State Owned Enterprises, Indonesia)
+catalog_edition: DEFEND ID 2025 Electronic System Catalog
+canonical_products: AXYS-CMS (MANDHALA-NG), AEROBAIT (TD120/TD170), DID 3.11, AUTACS (FCC/GCS), AEROSIGHT, OMNICOM-GB, OMNICOM-NV (OMNICORE-NV), OMNICOM-MP, LINK ID, AXYS-MS, AXYS-ISR, AXYS-MD (JTC2), MINDS, MAESTRO, XMover, CENTRINAV (NDDU), SPRINT
+total_pages: 22
+quantitative_specs_status: PARTIAL
+security_classification: INTERNAL_PRODUCT_CATALOG
+language: en
+---
+
+=== PAGE 1-2 (CATALOG PAGES 04-05) ===
+Section: DEFEND ID 2025 Table of Contents
+Source: Brosur PT Len Industri (2).pdf | Pages: 1-2 (Catalog Pages 04-05)
+
+[CATALOG STRUCTURE OVERVIEW]
+DEFEND ID 2025 Product Catalog Table of Contents.
+Included in this 22-page excerpt: Electronic System (PT Len Industri (Persero), 17 products, Catalog Pages 03-20).
+Other DEFEND ID holding categories listed in the master Table of Contents (not contained in this excerpt):
+- Energetic Materials
+- Land Platform
+- Aerospace Platform
+- Naval Shipbuilding
+
+[ELECTRONIC SYSTEM PRODUCT INDEX (17 PRODUCTS)]
+01. AXYS - CMS (Combat Management System / MANDHALA - NG) - Catalog Page 03 (PDF Page 5)
+02. AEROBAIT (Target Drone - TD120 & TD170) - Catalog Page 04 (PDF Page 6)
+03. DID 3.11 (Unmanned Aerial Vehicle) - Catalog Pages 05-06 (PDF Pages 7-8)
+04. AUTACS (UAV Flight Control Computer - FCC & GCS) - Catalog Page 07 (PDF Page 9)
+05. AEROSIGHT (Intelligent Surveillance System VTOL UAV) - Catalog Page 08 (PDF Page 10)
+06. OMNICOM - GB (Integrated Communication System - Ground Base Version) - Catalog Page 09 (PDF Page 11)
+07. OMNICOM - NV (Integrated Communication System - Naval Version) - Catalog Page 10 (PDF Page 12)
+08. OMNICOM - MP (Integrated Communication System - Mobile Platform Version) - Catalog Page 11 (PDF Page 13)
+09. LINK ID (Tactical Data Link) - Catalog Page 12 (PDF Page 14)
+10. AXYS - MS (MPA Mission System) - Catalog Page 13 (PDF Page 15)
+11. AXYS - ISR (ISR Command Control System) - Catalog Page 14 (PDF Page 16)
+12. AXYS - MD (Joint Tactical Command Control - JTC2) - Catalog Page 15 (PDF Page 17)
+13. MINDS (Multi-Intelligence Decision Support System) - Catalog Page 16 (PDF Page 18)
+14. MAESTRO (Integrated Asset Management System) - Catalog Page 17 (PDF Page 19)
+15. XMover (Fleet Management System) - Catalog Page 18 (PDF Page 20)
+16. CENTRINAV (Navigation Data Distribution System / NDDU) - Catalog Page 19 (PDF Page 21)
+17. SPRINT (Tactical Electric Trail Motorcycle) - Catalog Page 20 (PDF Page 22)
+
+=== PAGE 3 (CATALOG PAGE 01) ===
+Section: Ministry Cover Page
+Source: Brosur PT Len Industri (2).pdf | Page: 3 (Catalog Page 01)
+
+Ministry of State Owned Enterprises (BUMN), Republic of Indonesia
+Address: Jl. Medan Merdeka Selatan No. 13, Jakarta 10110, Indonesia
+Holding: DEFEND ID / PT Len Industri (Persero)
+
+=== PAGE 4 (CATALOG PAGE 02) ===
+Section: Category Divider - ELECTRONIC SYSTEM
+Source: Brosur PT Len Industri (2).pdf | Page: 4 (Catalog Page 02)
+
+Category: ELECTRONIC SYSTEM
+Lists all 17 PT Len Industri electronic and defense system products covered on Catalog Pages 03-20 (PDF Pages 5-22).
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 5 (CATALOG PAGE 03) ===
+Product: AXYS - CMS (Combat Management System / MANDHALA - NG)
+Aliases: AXYS-CMS, AXYS - CMS, MANDHALA-NG, MANDHALA - NG, MANDHALA (MK2), Mandhala-Mk2, CMS, Combat Management System
+Category: Naval Combat Management System (CMS)
+Domain Sectors: Defense, Naval Vessels, Maritime Security Operations
+Source: Brosur PT Len Industri (2).pdf | Page: 5 (Catalog Page 03)
+
+[PRODUCT TITLE]
+AXYS - CMS
+Combat Management System (MANDHALA - NG)
+
+[PRODUCT DESCRIPTION]
+Naval Combat Management System (CMS) designed for modern warships and maritime security vessels, integrating surveillance sensors, weapon/warfare operations, tactical coordination, and network-centric interoperability.
+
+[KEY CAPABILITIES]
+- Warfare Function:
+  * Anti-Surface Warfare (ASuW)
+  * Anti-Air Warfare (AAW)
+  * Anti-Submarine Warfare (ASW)
+  * Naval Gunfire Support (NGS)
+  * Electronic Warfare (EW)
+- Situation Awareness:
+  * Own ship data integration
+  * Surveillance sensor integration
+  * Track management
+  * Tactical picture compilation
+- Tactical Function:
+  * Stationing
+  * Sector screen
+  * Plan cordon
+- Interoperability:
+  * Full integration with LINK ID for Network Centric Warfare (NCW)
+- Unmanned Integration:
+  * UAV Integration Ready
+- Maritime Security Operations:
+  * Surveillance
+  * Anomaly detection
+  * Evidence acquisition
+  * Interdiction and arrest support
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN CATALOG PAGE 03 - SEE STANDALONE BROCHURE CMS Eng Ver.pdf (DOC-003) FOR MANDHALA (MK2) HARDWARE SPECS OR CONSULT PO TACIT KNOWLEDGE]
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 6 (CATALOG PAGE 04) ===
+Product: AEROBAIT (Target Drone - Variants TD120 and TD170)
+Aliases: AEROBAIT, Target Drone, AEROBAIT TD120, AEROBAIT TD170, TD120, TD170
+Category: Unmanned Aerial Target System / Target Drone
+Domain Sectors: Defense, Air Defense Training, Naval & Ground Gunnery Simulation
+Source: Brosur PT Len Industri (2).pdf | Page: 6 (Catalog Page 04)
+
+[PRODUCT TITLE]
+AEROBAIT
+Target Drone (TD120 & TD170)
+
+[PRODUCT DESCRIPTION]
+Remotely piloted aerial threat simulator designed for air defense and gunnery training. Features a lightweight catapult launcher, manual and autonomous autopilot waypoint flight modes, 4 smoke tracking flares, optional Missed Distance Indicator (MDI), and parachute recovery.
+
+[COMMAND AND CONTROL (C2)]
+- Digital proportional command and telemetry
+- Digital autopilot with autonomous waypoint navigation
+- Integrated GPS
+- Independent fail-safe system
+
+[TECHNICAL SPECIFICATIONS - VARIANT TD120]
+- Wingspan: 3.00 m
+- Length: 2.57 m
+- Height: 0.57 m
+- Weight: 15 - 20 kg
+- Power Plant: 12 HP Twin Cylinder
+- Speed: 32 - 180 km/hr
+- Operational Range: +/- 10 km
+- Endurance: +/- 30 minutes
+- Recovery: Parachute
+
+[TECHNICAL SPECIFICATIONS - VARIANT TD170]
+- Wingspan: 3.19 m
+- Length: 3.00 m
+- Height: 0.72 m
+- Weight: 17 - 27 kg
+- Power Plant: 17 HP Twin Cylinder
+- Speed: 80 - 200 km/hr
+- Operational Range: +/- 40 km
+- Endurance: +/- 60 minutes
+- Recovery: Parachute or skid landing
+
+[ADDITIONAL EQUIPMENT]
+- Lightweight catapult launcher
+- 4 smoke tracking flares
+- Optional Missed Distance Indicator (MDI)
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 7-8 (CATALOG PAGES 05-06) ===
+Product: DID 3.11 (Unmanned Aerial Vehicle)
+Aliases: DID 3.11, DID 3.11 UAV, Tactical Class UAV, Unmanned Aerial Vehicle
+Category: Tactical Class Unmanned Aerial Vehicle (UAV)
+Domain Sectors: Defense, Aerospace, Long-Endurance ISR, Maritime and Border Surveillance
+Source: Brosur PT Len Industri (2).pdf | Pages: 7-8 (Catalog Pages 05-06)
+
+[PRODUCT TITLE]
+DID 3.11
+Unmanned Aerial Vehicle (Tactical Class UAV)
+
+[PRODUCT DESCRIPTION]
+Tactical Class Unmanned Aerial Vehicle (UAV) featuring a modular open system architecture for long-endurance intelligence, surveillance, and reconnaissance (ISR) missions with wheeled take-off and landing capability and dual LOS/BLOS communications.
+
+[TECHNICAL SPECIFICATIONS]
+- Classification: Tactical Class UAV, Modular Open System
+- Maximum Take-Off Weight (MTOW): 360 kg (815.71 lbs)
+- Regular Payload Capacity: 50 kg (110.23 lbs)
+- Maximum Payload Capacity: 80 kg (176.37 lbs)
+- Endurance: Up to 16 hours
+- Service Ceiling: 5,000 m (16,404 ft)
+- Maximum Distance: 1,700 km (971.92 miles)
+- Cruising Speed: 100 - 180 km/h (54 - 122 knots)
+- Length: 4.39 m (14.73 ft)
+- Wingspan: 9.38 m (30.77 ft)
+- Height: 1.73 m (5.70 ft)
+- Engine: 25.5 kW @ 6,500 rpm, 4-Cylinder Gasoline
+- Maximum Fuel Capacity: 160 L
+- Communications: Line of Sight (LOS) and Satellite Communication (Satcom / BLOS)
+- LOS Data Link Range: 150 km (93.2 miles)
+- BLOS Range: Limited to maximum distance covered (1,700 km)
+- Launch and Recovery: Wheeled take-off and landing
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 9 (CATALOG PAGE 07) ===
+Product: AUTACS (UAV Flight Control Computer - FCC and GCS)
+Aliases: AUTACS, AUTACS-FCC, AUTACS-GCS, UAV Flight Control Computer, Flight Control Computer, Ground Control Station
+Category: UAV Avionics / Flight Control Computer and Ground Control Station
+Domain Sectors: Defense, Aerospace, Indigenous Unmanned Systems
+Source: Brosur PT Len Industri (2).pdf | Page: 9 (Catalog Page 07)
+
+[PRODUCT TITLE]
+AUTACS
+UAV Flight Control Computer (AUTACS-FCC & AUTACS-GCS)
+
+[PRODUCT DESCRIPTION]
+Indigenous Flight Control Computer (FCC) and Ground Control Station (GCS) developed in collaboration with the Ministry of Defense of the Republic of Indonesia (MoD Indonesia) for fixed-wing, multi-rotor, and single-rotor UAVs, complete with a flight control simulation system.
+
+[TECHNICAL SPECIFICATIONS - AUTACS-FCC (FLIGHT CONTROL COMPUTER)]
+- Form Factor: Compact
+- Internal Sensors: Internal AHRS (Attitude and Heading Reference System) and Barometric Sensor
+- External Sensor Compatibility: Ublox GPS and Xsens (Xsense) compatible
+- Flight Modes: Manual, Manual Assisted, Autopilot, Go Home, Loiter, Go Here
+- Dimensions: 130 x 100 x 28 mm
+- Weight: 150 g
+- Connections / Interfaces:
+  * RS232 and UART Serial
+  * 10-Channel PWM Output
+  * I2C
+  * SBUS
+  * 5-Channel Digital and Analog I/O
+- Power Supply: 18 - 30 VDC
+
+[TECHNICAL SPECIFICATIONS - AUTACS-GCS (GROUND CONTROL STATION)]
+- Form Factor: Compact, easy to carry, waterproof
+- Display: Dual display mode
+- Operating Endurance: Up to 6 hours operation
+- Dimensions: 977 x 417 x 156 mm
+- Weight: 18 kg
+- Connections / Interfaces:
+  * RS232 Serial
+  * 2x USB Ports
+- Power Supply: 220 VAC + 3 extended batteries @ 25,000 mAh each
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 10 (CATALOG PAGE 08) ===
+Product: AEROSIGHT (Intelligent Surveillance System VTOL UAV)
+Aliases: AEROSIGHT, Intelligent Surveillance System, VTOL UAV
+Category: Portable VTOL Surveillance UAV
+Domain Sectors: Defense, Tactical Reconnaissance, Maritime/Mobile Platform Surveillance, Effector Cueing
+Source: Brosur PT Len Industri (2).pdf | Page: 10 (Catalog Page 08)
+
+[PRODUCT TITLE]
+AEROSIGHT
+Intelligent Surveillance System (VTOL UAV)
+
+[PRODUCT DESCRIPTION]
+Portable Vertical Take-Off and Landing (VTOL) UAV equipped with Electro-Optical / Infrared (EO/IR) cameras and real-time data transmission. Features a Smart Landing System capable of landing on moving vehicles, an adaptive Ground Control Station (usable on moving platforms or fixed stations), and integration capability with effectors such as cannons, missile launchers, and kamikaze drones.
+
+[KEY FEATURES]
+- Portable VTOL configuration
+- EO/IR surveillance cameras
+- Real-time data transmission
+- Smart Landing System for moving vehicles
+- Adaptive Ground Control Station (moving platform or fixed station)
+- Effector integration ready (cannon, missile launcher, kamikaze drone)
+- Command and Control: Digital proportional C2, autopilot, GPS, fail-safe
+
+[TECHNICAL SPECIFICATIONS]
+- Wingspan: 2,400 mm (2.40 m)
+- Length: 1,100 mm (1.10 m)
+- Height: 300 mm (0.30 m)
+- Typical All-Up Weight: 8 kg
+- Speed: 70 - 90 km/hr
+- Operational Range: +/- 20 km
+- Endurance: +/- 45 minutes
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 11 (CATALOG PAGE 09) ===
+Product: OMNICOM - GB (Integrated Communication System - Ground Base Version)
+Aliases: OMNICOM-GB, OMNICOM - GB, Integrated Communication System - Ground Base Version, Voice and Video Communication System
+Category: Mission-Critical Integrated Communication System (Ground Base)
+Domain Sectors: Defense, Command Center, Ground-to-Ground and Ground-to-Air Communications
+Source: Brosur PT Len Industri (2).pdf | Page: 11 (Catalog Page 09)
+
+[PRODUCT TITLE]
+OMNICOM - GB
+Integrated Communication System - Ground Base Version
+
+[PRODUCT DESCRIPTION]
+IP/VoIP-based mission-critical integrated communication system engineered for ground command bases. Complies with the EUROCAE ED-137 standard and supports both Ground-to-Ground and Ground-to-Air operational communications.
+
+[KEY FEATURES]
+- IP/VoIP mission-critical voice communication architecture
+- Standard Compliance: EUROCAE ED-137
+- Operational Modes: Ground-to-Ground and Ground-to-Air communications
+- Real-time monitoring, audio recording, and centralized management
+- Redundant system configuration for high availability
+- Configurable communication channels
+- Hybrid interoperability: integrates modern IP infrastructure with legacy/traditional radio interfaces
+
+[DIAGRAM CONTEXT]
+Ground Base Interoperability Architecture Diagram: Shows Ground Base 1, Ground Base 2, and Ground Base 3 interconnected through OMNICOM-GB gateways interfacing with both IP-Radio and Non-IP (Legacy) Radio networks to communicate simultaneously with aircraft, naval ships, tanks, and tactical ground vehicles.
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: Standard compliance (EUROCAE ED-137) is specified, but channel count, concurrent user limits, hardware dimensions, power, and encryption cipher details are not specified in this brochure. See also standalone DOC-005 (OMNICOM-GB.pdf) for WebRTC video conferencing features.
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 12 (CATALOG PAGE 10) ===
+Product: OMNICOM - NV (Integrated Communication System - Naval Version)
+Aliases: OMNICOM-NV, OMNICOM - NV, OMNICORE - NV, Integrated Communication System - Naval Version, Naval ICS
+Category: Naval Integrated Communication System (ICS)
+Domain Sectors: Defense, Naval Vessels, Shipboard Communications
+Source: Brosur PT Len Industri (2).pdf | Page: 12 (Catalog Page 10)
+
+[PRODUCT TITLE]
+OMNICOM - NV
+Integrated Communication System - Naval Version
+(Note: Source catalog body text contains naming drift "OMNICORE - NV"; canonical product name is OMNICOM-NV.)
+
+[PRODUCT DESCRIPTION]
+Naval Integrated Communication System (ICS) featuring a Communication Control System (CCS) built on an IP-based network architecture, providing shipboard internal and external communications via rugged Voice Terminal Units (VTUs) in three functional configurations.
+
+[TECHNICAL SPECIFICATIONS - VOICE TERMINAL UNIT (VTU) VARIANTS]
+
+1. VTU Full Function:
+   - User Interface: Graphical UI, channel icons, status indicators, touch-based switching
+   - Voice Input: Built-in electret microphone and MIL-grade headset input
+   - Audio Output: Built-in 4W loudspeaker and headset port
+   - Headset Support: Dynamic headset with PTT or optional bone-conduction headset
+   - Housing / Protection: Aluminium alloy, IP54
+   - Installation: Wall-mounted, flush-mounted, or rack-mounted
+   - Power Supply: PoE 48 VDC
+   - Power Consumption: < 15 W average
+   - Dimensions: +/- 200 x 150 x 60 mm
+   - Operating Environment: -10 deg C to +55 deg C, Humidity 5% - 95% non-condensing
+   - EMC Compliance: MIL-STD-461G (optional)
+
+2. VTU Limited Function:
+   - User Interface: Graphical UI, channel icons, status indicators, touch-based switching
+   - Voice Input: Built-in electret microphone and MIL-grade headset input
+   - Audio Output: Built-in 4W loudspeaker and headset port
+   - Headset Support: Dynamic headset with PTT or optional bone-conduction headset
+   - Housing / Protection: Aluminium alloy, IP67
+   - Installation: Wall-mounted, flush-mounted, or rack-mounted
+   - Power Supply: PoE 48 VDC
+   - Power Consumption: < 15 W average
+   - Dimensions: +/- 200 x 150 x 60 mm
+   - Operating Environment: -10 deg C to +55 deg C, Humidity 5% - 95% non-condensing
+   - EMC Compliance: MIL-STD-461G (optional)
+
+3. VTU Specific Function:
+   - User Interface: Graphical UI, channel icons, status indicators, touch-based switching
+   - Voice Input: Built-in MIL-grade mic headset input
+   - Audio Output: Built-in headset port
+   - Headset Support: Built-in PTT headset
+   - Housing / Protection: Aluminium alloy, IP67
+   - Installation: Wall-mounted
+   - Power Supply: PoE 48 VDC
+   - Power Consumption: < 12 W average
+   - Dimensions: +/- 200 x 150 x 60 mm
+   - Operating Environment: -10 deg C to +55 deg C, Humidity 5% - 95% non-condensing
+   - EMC Compliance: MIL-STD-461G (optional)
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 13 (CATALOG PAGE 11) ===
+Product: OMNICOM - MP (Integrated Communication System - Mobile Platform Version)
+Aliases: OMNICOM-MP, OMNICOM - MP, Integrated Communication System - Mobile Platform Version, Armored Vehicle Intercom
+Category: Vehicular / Mobile Platform Integrated Communication System
+Domain Sectors: Defense, Armored Vehicles, Land Tactical Platforms
+Source: Brosur PT Len Industri (2).pdf | Page: 13 (Catalog Page 11)
+
+[PRODUCT TITLE]
+OMNICOM - MP
+Integrated Communication System - Mobile Platform Version
+
+[PRODUCT DESCRIPTION]
+Rugged, modular intercom and communication system engineered for armored vehicles and tactical mobile land platforms, providing clear internal crew intercom and seamless external tactical radio and Battle Management System (BMS) integration.
+
+[DIAGRAM CONTEXT]
+Armored Vehicle Architecture Diagram: Shows the central OMNICOM-MP Server connecting crew voice terminals (Commander, Driver, Gunner, Loader) with onboard Battle Management System (BMS) and external tactical radios.
+
+[TECHNICAL SPECIFICATIONS]
+- Architecture: Modular Hybrid (Analog with IP expansion)
+- Crew Capacity: Up to 6 voice terminals
+- External Radio Interfaces: Up to 4 external radios (HF / VHF / UHF)
+- Duplex Modes: Full Duplex Internal Intercom; Half/Full Duplex External Radio
+- Voice Activation & Control: VOX, PTT (Push-to-Talk), Priority Channels
+- Operating Voltage: 18 - 32 VDC (MIL-STD-1275 compliant)
+- Power Consumption: < 25 W per unit
+- Terminal Dimensions: Approximately 150 x 100 x 45 mm
+- Headset Interface: NATO 10-pin / Rugged Custom Jack
+- Data Interfaces: Optional Ethernet, UART, CAN
+- Environmental & EMC Compliance: MIL-STD-810G, MIL-STD-461F
+- Operating Temperature: -40 deg C to +71 deg C
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 14 (CATALOG PAGE 12) ===
+Product: LINK ID (Tactical Data Link)
+Aliases: LINK ID, Link ID, Link-ID, TDL, Tactical Data Link, National Tactical Data Link
+Category: National Tactical Data Link (TDL)
+Domain Sectors: Defense, Joint Multi-Domain Network-Centric Warfare (Air, Land, Sea, Subsurface)
+Source: Brosur PT Len Industri (2).pdf | Page: 14 (Catalog Page 12)
+
+[PRODUCT TITLE]
+LINK ID
+Tactical Data Link
+
+[PRODUCT DESCRIPTION]
+Sovereign National Tactical Data Link (free from foreign embargo restrictions) enabling transition from Platform-Centric Warfare to Network-Centric Warfare (NCW). Integrates directly with Command and Control (C2), Mission Systems, and Combat Management Systems (CMS) to build a unified Common Operational Picture (COP).
+
+[DATA EXCHANGE CAPABILITIES]
+- Own Platform Position/Status
+- Surveillance Track
+- Reference Point
+- Tactical Figure / Area
+- Command / Order
+- Engagement Coordination
+- Weapon Engagement Status
+- Status Reporting
+- Free Text Messaging
+- Electronic Warfare (EW) data
+
+[TRACK MANAGEMENT]
+- Own Force Tracks
+- Surface Tracks
+- Air Tracks
+- Land Tracks
+- Subsurface Tracks
+- Acoustic Bearing
+- EW Bearing
+
+[KEY FEATURES]
+- Software-embedded data encryption
+- Multi-mode communications: LOS, ELOS, and BLOS with simultaneous V/UHF and HF radio operation
+- Beyond Line of Sight (BLOS) targeting support
+- Late network entry
+- V/UHF-to-HF relay networking capability
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: Exact RF frequencies, bit rates, node limits, hardware SWaP, and cipher details are not specified in this brochure.
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 15 (CATALOG PAGE 13) ===
+Product: AXYS - MS (MPA Mission System)
+Aliases: AXYS-MS, AXYS - MS, CTDLS AXYS-MS, MPA Mission System, Maritime Patrol Aircraft Mission System
+Category: Airborne Mission System / Maritime Patrol Aircraft (MPA)
+Domain Sectors: Defense, Aerospace, Maritime Domain Awareness, ASW, ISR, SAR
+Source: Brosur PT Len Industri (2).pdf | Page: 15 (Catalog Page 13)
+
+[PRODUCT TITLE]
+AXYS - MS
+MPA Mission System
+
+[PRODUCT DESCRIPTION]
+Airborne mission system serving as the command and sensor-fusion nerve center for Maritime Patrol Aircraft (MPA), transforming the aircraft into a multi-role surveillance, reconnaissance, anti-submarine warfare (ASW), and response platform.
+
+[KEY FEATURES]
+- Navigation and Flight Management
+- Secure Communication (Radio and Satcom)
+- Datalink Network
+- Sensor Integration (Radar, EO/IR, ESM, AIS, Acoustic)
+- Magnetic Anomaly Detector (MAD) Integration for ASW submarine detection
+- Message Over Link (text and images via datalink)
+- Recording and Replay
+- Export Report
+- Territorial Violation Warning: alerts for ADIZ (Air Defense Identification Zone), ACM (Airspace Control Means), and Defended Area violations
+- Tactical Display:
+  * Configurable maps with contour data (vector or raster files)
+  * Customizable tactical object symbols
+  * Multiple measurement units and grid types
+  * Tactical object filtering
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: See also standalone DOC-002 (AXYS-MS CTDLS Eng Ver.pdf) for detailed advantages (Sensor Fusion, Dynamic Threat & Behavioral Profiling, Adaptive & Modular, Multi-Layered Surveillance Strategy).
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 16 (CATALOG PAGE 14) ===
+Product: AXYS - ISR (ISR Command Control System)
+Aliases: AXYS-ISR, AXYS - ISR, ISR Command Control System, ISR C2 System
+Category: Intelligence, Surveillance, and Reconnaissance (ISR) Command and Control
+Domain Sectors: Defense, Multi-Domain C4ISR (Space, Air, Sea, Land)
+Source: Brosur PT Len Industri (2).pdf | Page: 16 (Catalog Page 14)
+
+[PRODUCT TITLE]
+AXYS - ISR
+ISR Command Control System
+
+[PRODUCT DESCRIPTION]
+Digital nerve center fusing multi-domain sensors across space, air, sea, and land into a single real-time operational map for rapid intelligence analysis and precision command.
+
+[KEY FEATURES]
+- Navigation and Flight Management
+- Secure Communication (Radio and Satcom)
+- Datalink Network
+- Sensor Integration (Radar, AIS, EO/IR, ESM)
+- Magnetic Anomaly Detector (MAD) Integration
+- Intelligence Gathering (sensor capture intelligence database)
+- Message Over Link (text and images)
+- Recording and Replay
+- Export Report Table
+- Territorial Violation Warning (ADIZ, ACM, Defended Area alerts)
+- Tactical Display (vector/raster contour maps, custom symbols, multiple units/grids, tactical object filter)
+
+[KEY ADVANTAGES]
+- Hyper Aware
+- Dynamic Threat Library and Behavioral Profiling
+- Open Architecture
+- Multi-Layered Surveillance Strategy
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 17 (CATALOG PAGE 15) ===
+Product: AXYS - MD (Joint Tactical Command Control - JTC2)
+Aliases: AXYS-MD, AXYS - MD, Joint Tactical Command Control, JTC2, ARMY JTC2, AIRFORCE JTC2, NAVAL JTC2
+Category: Multi-Domain Joint Tactical Command and Control (JTC2)
+Domain Sectors: Defense, Tri-Service Joint Operations (Army, Air Force, Navy)
+Source: Brosur PT Len Industri (2).pdf | Page: 17 (Catalog Page 15)
+
+[PRODUCT TITLE]
+AXYS - MD
+Joint Tactical Command Control (JTC2)
+
+[PRODUCT DESCRIPTION]
+Interdomain real-time joint forces Command and Control (C2) platform uniting Army, Air Force, and Navy tactical operations in a single cohesive command environment.
+
+[SERVICE-SPECIFIC MODULES]
+- ARMY JTC2: Combat, Border Security, Internal Security
+- AIRFORCE JTC2: Air Patrol, Air Combat, Air Mission Control
+- NAVAL JTC2: Naval Combat, Maritime Security and Patrol, Sea Mission Control
+
+[KEY ADVANTAGES AND CAPABILITIES]
+- Visualize Battlefield: Unified multi-domain view across Air, Land, Surface, Subsurface, and Space.
+- Digital Control:
+  * Command Order
+  * Engagement Coordination, Engagement Status, and Engagement Report
+  * Area of Interest (AoI) and Geo-Fencing
+  * Point of Interest (PoI)
+  * Route Plan and Control
+- AI Powered:
+  * Threat Evaluation
+  * Mission Assignment
+  * Weapon Trial
+  * Automatic Track Identification
+  * Route Optimization
+- Profiling and Secure Access:
+  * User Profile
+  * User and Role Management
+  * Account Lockout Policy
+- General Capabilities:
+  * Exercise Mode
+  * Recording and Replay
+  * Chat and Reporting
+  * MIL-STD and custom tactical symbols
+  * Cartographic map support: Raster, Vector, Potrud, Pushidrosal, and DisTopad maps
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: Hardware deployment sizing, concurrent operator limits, and database/network throughput metrics are not specified in this brochure.
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 18 (CATALOG PAGE 16) ===
+Product: MINDS (Multi-Intelligence Decision Support System)
+Aliases: MINDS, Multi-Intelligence Decision Support System, Multi-INT DSS
+Category: AI-Powered Multi-Intelligence Analysis and Decision Support Software
+Domain Sectors: Defense, Intelligence Agencies, Law Enforcement (TNI, Polri, BIN)
+Source: Brosur PT Len Industri (2).pdf | Page: 18 (Catalog Page 16)
+
+[PRODUCT TITLE]
+MINDS
+Multi-Intelligence Decision Support System
+
+[PRODUCT DESCRIPTION]
+AI-based intelligence collection, fusion, and analysis software built for national defense, law enforcement, and intelligence agencies (including TNI, Polri, and BIN). Consolidates multi-source intelligence streams into actionable early warnings and mission support.
+
+[INTELLIGENCE DATA SOURCES]
+- HUMINT (Human Intelligence)
+- OSINT (Open-Source Intelligence)
+- GEOINT (Geospatial Intelligence)
+- SIGINT (Signals Intelligence)
+- IMINT (Imagery Intelligence)
+- AIS (Automatic Identification System - Maritime)
+- ADS-B (Automatic Dependent Surveillance-Broadcast - Aviation)
+- Government Data Sources
+
+[KEY CAPABILITIES]
+- Social Media Crawling
+- News Crawling
+- Daily Field Report ingestion
+- Social network analysis and crime pattern analysis
+- Ship trajectory pattern analysis and maritime anomaly detection
+- Multi-source data fusion and correlation
+- Automated summary reporting
+- Early warning alerts
+- Safety and security monitoring
+- Mission management
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: Server infrastructure sizing, data ingestion throughput, retention capacity, and supported deployment architectures (on-premise/air-gapped) are not specified in this brochure.
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 19 (CATALOG PAGE 17) ===
+Product: MAESTRO (Integrated Asset Management System)
+Aliases: MAESTRO, Integrated Asset Management System, Asset Management and MRO System
+Category: Enterprise / Defense Asset Management, MRO, KMS, and LMS Software
+Domain Sectors: Defense Logistics, Enterprise Fleet/Equipment Maintenance, Civil & Industrial Operations
+Source: Brosur PT Len Industri (2).pdf | Page: 19 (Catalog Page 17)
+
+[PRODUCT TITLE]
+MAESTRO
+Integrated Asset Management System
+
+[PRODUCT DESCRIPTION]
+AI-powered integrated asset management platform unifying asset lifecycle tracking, spare parts inventory, Maintenance, Repair, and Overhaul (MRO), Knowledge Management System (KMS), and Learning Management System (LMS).
+
+[SUPPORTED MAINTENANCE MODES (5 MODES)]
+1. Assertive Maintenance
+2. Predictive Maintenance
+3. Preventive Maintenance
+4. Condition-Based Maintenance
+5. Reactive Maintenance
+
+[SMART FEATURES AND MODULES]
+- Dashboard
+- Event Management
+- Smart Data Entry
+- Chat
+- Knowledge Management System (KMS)
+- AI Enhancement
+- Asset Distribution
+- E-Library
+- Asset Management
+- Ticketing Module
+- Asset Maintenance
+- Work Order Management
+- Administration
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: Deployment architecture, ERP/SAP API integration details, maximum managed asset volume, and hosting requirements are not specified in this brochure.
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 20 (CATALOG PAGE 18) ===
+Product: XMover (Fleet Management System)
+Aliases: XMover, X-Mover, Fleet Management System, Public Transport and Logistics Fleet Management
+Category: AI-Driven Fleet and Public Transportation Management System
+Domain Sectors: Civil Transportation, Public Transit, Logistics, Operational Fleet Management
+Source: Brosur PT Len Industri (2).pdf | Page: 20 (Catalog Page 18)
+
+[PRODUCT TITLE]
+XMover
+Fleet Management System
+
+[PRODUCT DESCRIPTION]
+AI-driven fleet, public transportation, and logistics management system designed for both civil transit and operational vehicle fleets. Incorporates AI capabilities including face recognition driver authentication, driver behavior monitoring (speed, harsh braking, fuel usage), passenger demand prediction, and automated people counting.
+
+[KEY FEATURES AND MODULES]
+- AVL (Automatic Vehicle Locator)
+- AFC (Automatic Fare Collection - supporting e-money and cashless payments)
+- RMS (Resource Management System)
+- VOP (Vehicle Operation and Planning)
+- PIS (Passenger Information System)
+- Web and Mobile Applications
+
+[AI CAPABILITIES]
+- Face recognition for driver authentication
+- Driver behavior analysis (speed, braking, fuel consumption)
+- Demand prediction
+- Automated people counting
+
+[TECHNICAL SPECIFICATIONS AND QUANTITATIVE DATA]
+[NOT SPECIFIED IN BROCHURE - REQUIRES PO TACIT KNOWLEDGE]
+Note: On-board unit (OBU) hardware specs, cellular/GNSS interfaces, payment gateway standards, and cloud/on-premise scaling limits are not specified in this brochure.
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 21 (CATALOG PAGE 19) ===
+Product: CENTRINAV (Navigation Data Distribution System / NDDU)
+Aliases: CENTRINAV, NDDU, Navigation Data Distribution Unit, Navigation Data Distribution System
+Category: Navigation Data Distribution Subsystem
+Domain Sectors: Defense, Maritime, Naval Vessels, Aviation
+Source: Brosur PT Len Industri (2).pdf | Page: 21 (Catalog Page 19)
+
+[PRODUCT TITLE]
+CENTRINAV
+Navigation Data Distribution System (NDDU)
+
+[PRODUCT DESCRIPTION]
+Critical navigation data distribution subsystem that collects, synchronizes, processes, and distributes accurate real-time navigation parameters (position, velocity, heading, time) across maritime, defense, and aviation platforms, supporting Inertial Navigation Systems (INS) and multi-sensor inputs.
+
+[KEY FEATURES]
+- Centralized Data Integration
+- Real-Time Distribution
+- High-Precision Synchronization (GPS time / IRIG-B synchronization)
+- Redundancy and Reliability
+- Scalability and Flexibility
+- User-Friendly Web-Based System Administration Interface
+- Navigation Data Simulation for Maintenance and Training Mode
+- Custom Input Injection
+
+[TECHNICAL SPECIFICATIONS]
+- Supported Hardware Interfaces:
+  * Serial: RS-422, RS-485, RS-232
+  * Ethernet: TCP/IP Client or Server, UDP Unicast, Broadcast, Multicast
+  * Digital: Pulses PPS/PPNM, Logic
+  * Analog (Optional): Synchro
+- Supported Data Protocols:
+  * NMEA-0183
+  * IEC 61162-1, IEC 61162-2, IEC 61162-450
+  * Proprietary (on request based on ICD)
+- Serial Configuration: Configurable serial baudrates
+- Data Update Frequency: Up to 100 Hz
+- Port Capacity: Up to 32 ports (input or output) for Serial, Digital, or Analog interfaces
+  (Cross-reference note: Standalone brochure NDDU Eng Ver.pdf [DOC-004] additionally specifies "Up to 20 Gigabit Ethernet ports with unlimited clients".)
+- Hardware & Power:
+  * Marine-grade hardware
+  * NTP Time Server
+  * Marine-grade Uninterruptible Power Supply (UPS) system
+- Web-Based System Administration:
+  * Sensor Devices Configuration
+  * Consumer Devices Configuration
+  * Interfaces Configuration
+  * Automatic Data Logger (Incoming and Outgoing Data)
+  * Real-Time Diagnostics
+  * Sensor Data Simulation (Maintenance and Training Mode)
+  * Automatic Selection of Sensor Data Source
+
+[DATA COMPLETENESS NOTES]
+Not specified in brochure (requires PO tacit knowledge if requested): Physical dimensions, weight, power consumption (Watts), operating temperature range, ingress protection (IP) rating.
+
+--- PRODUCT BOUNDARY ---
+=== PAGE 22 (CATALOG PAGE 20) ===
+Product: SPRINT (Tactical Electric Trail Motorcycle)
+Aliases: SPRINT, Tactical Electric Trail Motorcycle, Tactical Electric Motorcycle
+Category: Tactical Stealth Electric Mobility / Light Reconnaissance Vehicle
+Domain Sectors: Defense (Special Forces, Reconnaissance, Rapid Response), Civil-Military Operations (Disaster Relief, Border Patrol, Environmental Operations)
+Source: Brosur PT Len Industri (2).pdf | Page: 22 (Catalog Page 20)
+
+[PRODUCT TITLE]
+SPRINT
+Tactical Electric Trail Motorcycle
+
+[PRODUCT DESCRIPTION]
+Stealth off-road electric trail motorcycle designed for special forces, reconnaissance, rapid-response units, and civil-military operations including disaster relief, border patrol, and environmental monitoring. Delivers quiet low-signature mobility with flexible field charging support.
+
+[TECHNICAL SPECIFICATIONS]
+- Motor: High-torque DC 3 kW
+- Top Speed: 80 km/h
+- Operational Range: Up to 90 km per charge
+- Battery: Military-grade lithium-ion
+- Charging Time: 4 - 8 hours (compatible with field generators, solar arrays, and vehicle power)
+- Weight: 120 kg +/- 5%
+- Payload Capacity: +/- 190 kg
+- Suspension: Telescopic
+- Tires: Dual purpose
+
+[DATA COMPLETENESS NOTES]
+Not specified in brochure (requires PO tacit knowledge if requested): Battery capacity (kWh/Ah), voltage, IP waterproofing/wading depth rating, climbing gradient, and overall chassis dimensions.

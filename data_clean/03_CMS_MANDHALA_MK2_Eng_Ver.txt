@@ -1,0 +1,70 @@
+--- DOCUMENT METADATA ---
+document_id: DOC-003-CMS-MANDHALA-MK2
+source_file: CMS Eng Ver.pdf
+source_sha256: D07064358044318845196840930E54CE889FF27AD2074600B858FE5F72FCEF5C
+source_type: product_brochure_ocr
+publisher: PT Len Industri (Persero) / DEFEND ID
+canonical_product: MANDHALA (MK2) Combat Management System
+aliases: MANDHALA (MK2), Mandhala-Mk2, CMS, AXYS-CMS, AXYS - CMS, MANDHALA-NG, MANDHALA - NG, Combat Management System
+category: Naval Combat Management System (CMS)
+domain_sectors: Defense, Naval Vessels, Maritime Warfare
+total_pages: 1
+quantitative_specs_status: AVAILABLE
+security_classification: INTERNAL_PRODUCT_CATALOG
+language: en
+---
+
+=== PAGE 1 ===
+Product: MANDHALA (MK2) Combat Management System
+Aliases: MANDHALA (MK2), Mandhala-Mk2, CMS, AXYS-CMS, MANDHALA-NG, Combat Management System
+Source: CMS Eng Ver.pdf | Page: 1
+
+[PRODUCT TITLE]
+MANDHALA (MK2)
+Combat Management System
+
+[PRODUCT DESCRIPTION]
+Combat Management System Mandhala-Mk2 is an integrated system designed for naval vessels to enhance situational awareness, decision-making, and combat effectiveness. By integrating surveillance, threat evaluation, and engagement capabilities, Mandhala-Mk2 enables commanders to efficiently coordinate operations, optimize resource deployment, and respond to threats promptly.
+
+[MAIN FUNCTIONALITIES]
+- Own Ship's and Environmental Data
+- Situation Awareness
+- Tactical Navigation
+- Warfare Operation
+- Force Warfare Coordination
+- Air Control
+
+[TECHNICAL SPECIFICATIONS]
+- Display: 30-32 inch LCD Monitor with up to 2K resolution.
+- Operator Input and Control Devices:
+  * QWERTY Keyboard
+  * Trackball
+  * 7-10 inch touch screen Rapid Access Command Entry (RACE)
+  * Protected Keys
+  * Joystick
+  * Customized Intercom Mount (Optional)
+  * Footswitch Push-to-Talk (PTT) (Optional)
+- Network: Data and video gigabit ethernet network connection.
+- Power Backup: Uninterruptible Power Supply (UPS).
+- Dimensions: 953 (D) x 833 (W) x 1496 (H) mm.
+- Weight: Estimated total weight +/- 150 kg.
+- Power Consumption: 1800 Watt.
+
+[DIAGRAM CONTEXT]
+Naval CMS Integration Architecture Diagram: Connects shipboard sensor and tactical subsystems to the CMS Mandhala-Mk2 hardware suite:
+- Integrated Sensors and External Inputs:
+  * Tracking Radar
+  * Navigation Radar
+  * Electro-Optical (EO) Sensor
+  * Surveillance Radar
+  * I-ESM (Integrated Electronic Support Measures)
+  * Tactical Data Link (TDL)
+  * Navigation System (Gyro, GPS, Speedlog, Echo Sounder, Anemometer, AIS)
+- CMS Mandhala-Mk2 Core Hardware Elements:
+  * Electronic Control Cabinet
+  * Multi-Function Console (MFC)
+  * Large Screen Display (LSD)
+
+[DATA COMPLETENESS NOTES]
+Available quantitative specs: Monitor size/resolution, touch screen size, network speed class, physical dimensions, estimated weight, power consumption.
+Not specified in brochure (requires PO tacit knowledge if requested): Operating temperature/shock/vibration MIL-STD ratings, max track capacity, weapon system compatibility list, power supply voltage/frequency (e.g., 115V/220V 50/60Hz).

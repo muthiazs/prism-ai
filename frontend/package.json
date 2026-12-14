@@ -9,9 +9,11 @@
     "preview": "vite preview --port 5173"
   },
   "dependencies": {
+    "jspdf": "^4.2.1",
     "lucide-react": "^0.511.0",
     "mammoth": "^1.13.1",
     "pdfjs-dist": "^5.6.205",
+    "pptxgenjs": "^4.0.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },

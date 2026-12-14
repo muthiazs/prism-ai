@@ -1,0 +1,243 @@
+{
+  "name": "WF-3-Train-From-UI",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "prism-train-doc",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "wf3-webhook",
+      "name": "Webhook Train From UI",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        200,
+        300
+      ],
+      "webhookId": "prism-train-doc-webhook"
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json;\nconst body = raw.body || raw;\n\nconst content = String(body.content || '').trim();\nconst canonicalProduct = String(body.canonical_product || 'Custom PT Len Product').trim();\nconst sourceFile = String(body.source_file || 'UI_Upload.txt').trim();\nconst aliases = String(body.aliases || '').trim();\nconst category = String(body.category || 'Custom Knowledge').trim();\nconst submittedByRole = String(body.submitted_by_role || 'Product Manager').trim();\nconst docId = String(body.doc_id || `DOC-UI-${Date.now()}`);\n\nif (!content) {\n  throw new Error('Konten dokumen untuk training tidak boleh kosong.');\n}\n\nconst header = [\n  `Product: ${canonicalProduct}`,\n  aliases ? `Aliases: ${aliases}` : '',\n  `Category: ${category}`,\n  `Source: ${sourceFile} | Uploaded via PRISM AI UI (${submittedByRole})`,\n  ''\n].filter(Boolean).join('\\n');\n\nconst parts = content.split('--- PRODUCT BOUNDARY ---').map(s => s.trim()).filter(Boolean);\n\nreturn parts.map((part, idx) => ({\n  json: {\n    doc_id: docId,\n    source_file: sourceFile,\n    source_sha256: 'ui-upload',\n    canonical_product: canonicalProduct,\n    aliases,\n    page_ref: parts.length > 1 ? `UI-Part-${idx + 1}` : 'UI-1',\n    pageContent: `${header}\\n${part}`\n  }\n}));"
+      },
+      "id": "wf3-prepare",
+      "name": "Prepare Training Chunks",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "tableName": "n8n_prism_vectors",
+        "embeddingBatchSize": 20,
+        "options": {}
+      },
+      "id": "wf3-pgvector-insert",
+      "name": "Insert New Vectors",
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePGVector",
+      "typeVersion": 1.3,
+      "position": [
+        700,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-embedding-001"
+      },
+      "id": "wf3-gemini-embeddings",
+      "name": "Gemini Embeddings Train",
+      "type": "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        620,
+        540
+      ]
+    },
+    {
+      "parameters": {
+        "dataType": "json",
+        "jsonMode": "expressionData",
+        "jsonData": "={{ $json.pageContent }}",
+        "textSplittingMode": "custom",
+        "options": {
+          "metadata": {
+            "metadataValues": [
+              {
+                "name": "doc_id",
+                "value": "={{ $json.doc_id }}"
+              },
+              {
+                "name": "source_file",
+                "value": "={{ $json.source_file }}"
+              },
+              {
+                "name": "source_sha256",
+                "value": "={{ $json.source_sha256 }}"
+              },
+              {
+                "name": "canonical_product",
+                "value": "={{ $json.canonical_product }}"
+              },
+              {
+                "name": "aliases",
+                "value": "={{ $json.aliases }}"
+              },
+              {
+                "name": "page_ref",
+                "value": "={{ $json.page_ref }}"
+              }
+            ]
+          }
+        }
+      },
+      "id": "wf3-data-loader",
+      "name": "Default Data Loader",
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        840,
+        540
+      ]
+    },
+    {
+      "parameters": {
+        "chunkSize": 1200,
+        "chunkOverlap": 180,
+        "options": {}
+      },
+      "id": "wf3-text-splitter",
+      "name": "Recursive Character Text Splitter",
+      "type": "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter",
+      "typeVersion": 1,
+      "position": [
+        920,
+        740
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const inserted = $input.all();\nconst req = $('Prepare Training Chunks').first().json;\nreturn [{\n  json: {\n    status: 'success',\n    doc_id: req.doc_id,\n    canonical_product: req.canonical_product,\n    source_file: req.source_file,\n    chunks_indexed: inserted.length,\n    indexed_at: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "wf3-summary",
+      "name": "Summarize Indexing",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        980,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "wf3-respond",
+      "name": "Respond Training OK",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        1220,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook Train From UI": {
+      "main": [
+        [
+          {
+            "node": "Prepare Training Chunks",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Training Chunks": {
+      "main": [
+        [
+          {
+            "node": "Insert New Vectors",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Embeddings Train": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Insert New Vectors",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Default Data Loader": {
+      "ai_document": [
+        [
+          {
+            "node": "Insert New Vectors",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recursive Character Text Splitter": {
+      "ai_textSplitter": [
+        [
+          {
+            "node": "Default Data Loader",
+            "type": "ai_textSplitter",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Insert New Vectors": {
+      "main": [
+        [
+          {
+            "node": "Summarize Indexing",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Summarize Indexing": {
+      "main": [
+        [
+          {
+            "node": "Respond Training OK",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "wf3-prism-train-ui-v1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

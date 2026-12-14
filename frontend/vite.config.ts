@@ -14,6 +14,11 @@ export default defineConfig({
         changeOrigin: true,
         rewrite: () => '/webhook/prism-demo-chat',
       },
+      '/api/train': {
+        target: 'http://localhost:5678',
+        changeOrigin: true,
+        rewrite: () => '/webhook/prism-train-doc',
+      },
     },
   },
 });

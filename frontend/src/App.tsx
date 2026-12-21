@@ -21,6 +21,7 @@ import {
   Menu,
   Moon,
   Paperclip,
+  Presentation,
   RefreshCw,
   Search,
   Send,
@@ -100,7 +101,11 @@ function getFitBadgeClass(status: FitStatus | string, dark: boolean): string {
     : 'bg-rose-50 text-rose-700 border-rose-200';
 }
 
-export default function App() {
+interface AppProps {
+  onOpenPresentation?: () => void;
+}
+
+export default function App({ onOpenPresentation }: AppProps) {
   const [dark, setDark] = useState<boolean>(() => {
     const saved = localStorage.getItem(THEME_KEY);
     return saved ? saved === 'dark' : false;
@@ -876,6 +881,18 @@ export default function App() {
           </div>
 
           <div className="flex items-center gap-2 sm:gap-3">
+            {onOpenPresentation && (
+              <button
+                type="button"
+                onClick={onOpenPresentation}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-white/15 px-2.5 py-1 text-xs font-semibold text-white transition hover:bg-white/25"
+                title="Buka Web Presentasi Interaktif (/presentasi)"
+              >
+                <Presentation className="h-3.5 w-3.5" />
+                <span className="hidden md:inline">Presentasi</span>
+              </button>
+            )}
+
             {/* Role-Based Switcher (Tanpa Login) */}
             <div className="flex items-center gap-1.5 rounded-lg bg-white/15 px-2.5 py-1 text-xs">
               <Shield className="h-3.5 w-3.5 text-white/85" />
